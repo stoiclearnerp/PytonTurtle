@@ -1,0 +1,10 @@
+import turtle
+t= turtle.Turtle()
+t.speed(0.5)
+screen= turtle.Screen()
+screen.title("Turtle code")
+screen.bgcolor("skyblue")
+t.left(20)
+t.forward(100)
+t.up()
+t.exitonclick()
